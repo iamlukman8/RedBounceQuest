@@ -1,0 +1,9 @@
+<resources>
+    <!-- Full-screen, no action bar. Compose draws everything. -->
+    <style name="Theme.RedBounceQuest" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@color/sky</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
